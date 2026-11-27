@@ -1,0 +1,28 @@
+---
+description: Do not combine rounded corners with thick side accent borders
+alwaysApply: true
+---
+
+# No toenail borders
+
+A **toenail border** is a thick colored edge on one side (`border-l-*`, `border-r-*`, etc.) on a container that also has border radius (`rounded-*`, or card utilities like `card-muted` / `card-surface` that include `rounded-xl`). The stroke follows the corner curve and reads as a curved “toenail” accent—avoid this pattern.
+
+## Do not
+
+```tsx
+// Bad: rounded card + left accent
+<section className="card-muted border-l-4 border-l-case-dat p-5" />
+<section className="rounded-xl bg-card border-l-4 border-l-case-dat p-5" />
+```
+
+## Prefer
+
+- Use **square corners** (`rounded-none`) when a thick side accent is needed.
+- Or use full borders, background tints, or spacing—without side-only thick borders on rounded boxes.
+
+```tsx
+// Good: straight left bar on a square card
+<section className="rounded-none border-l-4 border-l-case-dat bg-card p-5" />
+```
+
+When adding UI in this project, never pair `border-l-4` (or similar one-sided thick borders) with rounded corner utilities on the same element.

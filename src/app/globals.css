@@ -1,26 +1,104 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  --color-canvas: #121317;
+  --color-ink: #f2f3f5;
+  --color-muted: #9ca3af;
+  --color-brand: #facc15;
+  --color-brand-ink: #121317;
+  --color-wrong: #f87171;
+  --color-card: #1c1e24;
+  --color-raised: #262932;
+  --color-card-muted: #1c1e24;
+  --color-case-nom: #34d399;
+  --color-case-akku: #60a5fa;
+  --color-case-dat: #fb923c;
+  --color-case-gen: #a78bfa;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+}
+
+@keyframes answer-pop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.03);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes answer-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20%,
+  60% {
+    transform: translateX(-4px);
+  }
+  40%,
+  80% {
+    transform: translateX(4px);
+  }
+}
+
+@layer components {
+  .btn-pill {
+    @apply flex min-h-12 items-center justify-center rounded-full bg-brand px-6 text-xl font-bold text-brand-ink transition active:scale-[0.98];
+  }
+
+  .btn-pill-dark {
+    @apply flex min-h-12 items-center justify-center rounded-full bg-brand-ink px-6 text-xl font-bold text-brand transition active:scale-[0.98];
+  }
+
+  .btn-pill-white {
+    @apply flex min-h-12 items-center justify-center rounded-full bg-ink px-6 text-xl font-bold text-canvas transition active:scale-[0.98];
+  }
+
+  .btn-pill-outline {
+    @apply flex min-h-12 items-center justify-center rounded-full border border-case-dat bg-transparent px-6 text-xl font-bold text-case-dat transition active:scale-[0.98];
+  }
+
+  .card-surface {
+    @apply rounded-xl bg-card;
+  }
+
+  .card-hero {
+    @apply rounded-xl bg-brand text-brand-ink;
+  }
+
+  .card-muted {
+    @apply rounded-xl bg-card;
+  }
+
+  .label-caps {
+    @apply text-[13px] font-bold tracking-[0.08em] uppercase;
+  }
+
+  .type-display {
+    @apply text-4xl font-extrabold tracking-tight;
+  }
+
+  .type-sentence {
+    @apply text-[26px] font-semibold leading-relaxed;
+  }
+
+  .type-explanation {
+    @apply text-[15px] font-normal leading-relaxed;
+  }
+
+  .animate-answer-pop {
+    animation: answer-pop 0.35s ease-out;
+  }
+
+  .animate-answer-shake {
+    animation: answer-shake 0.35s ease-out;
+  }
 }

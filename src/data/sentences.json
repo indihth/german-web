@@ -1,0 +1,1216 @@
+[
+  {
+    "id": "a1-001",
+    "level": "A1-A2",
+    "sentence": "Der Mann liest das Buch.",
+    "translation": "The man is reading the book.",
+    "topics": [
+      "subject",
+      "direct-object",
+      "accusative-verb"
+    ],
+    "contrastId": null,
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Der Mann",
+        "start": 0,
+        "end": 8,
+        "lemma": "Mann",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "Der Mann ist das Subjekt. Er liest. Deshalb steht er im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "das Buch",
+        "start": 15,
+        "end": 23,
+        "lemma": "Buch",
+        "kind": "noun",
+        "gender": "neuter",
+        "number": "singular",
+        "case": "akkusativ",
+        "reason": "direct-object",
+        "trigger": "lesen",
+        "explanation": "Das Buch ist das direkte Objekt. Das Verb 'lesen' verlangt den Akkusativ. Frage: Was liest der Mann?"
+      }
+    ]
+  },
+  {
+    "id": "a1-002",
+    "level": "A1-A2",
+    "sentence": "Die Frau kauft einen Apfel.",
+    "translation": "The woman buys an apple.",
+    "topics": [
+      "subject",
+      "direct-object",
+      "accusative-verb"
+    ],
+    "contrastId": null,
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Die Frau",
+        "start": 0,
+        "end": 8,
+        "lemma": "Frau",
+        "kind": "noun",
+        "gender": "feminine",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "Die Frau ist das Subjekt. Sie kauft. Deshalb steht sie im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "einen Apfel",
+        "start": 15,
+        "end": 26,
+        "lemma": "Apfel",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "akkusativ",
+        "reason": "direct-object",
+        "trigger": "kaufen",
+        "explanation": "'kaufen' verlangt den Akkusativ. 'Apfel' ist maskulin. Deshalb heißt es 'einen Apfel', nicht 'ein Apfel'."
+      }
+    ]
+  },
+  {
+    "id": "a1-003",
+    "level": "A1-A2",
+    "sentence": "Das Kind sieht die Katze.",
+    "translation": "The child sees the cat.",
+    "topics": [
+      "subject",
+      "direct-object",
+      "accusative-verb"
+    ],
+    "contrastId": null,
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Das Kind",
+        "start": 0,
+        "end": 8,
+        "lemma": "Kind",
+        "kind": "noun",
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "Das Kind ist das Subjekt. Es sieht. Deshalb steht es im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "die Katze",
+        "start": 15,
+        "end": 24,
+        "lemma": "Katze",
+        "kind": "noun",
+        "gender": "feminine",
+        "number": "singular",
+        "case": "akkusativ",
+        "reason": "direct-object",
+        "trigger": "sehen",
+        "explanation": "'sehen' verlangt den Akkusativ. 'Katze' ist feminin. Der Artikel bleibt 'die' und sieht aus wie der Nominativ. Frage: Wen oder was sieht das Kind?"
+      }
+    ]
+  },
+  {
+    "id": "a1-004",
+    "level": "A1-A2",
+    "sentence": "Der Junge ist ein Schüler.",
+    "translation": "The boy is a pupil.",
+    "topics": [
+      "subject",
+      "predicate-nominative"
+    ],
+    "contrastId": null,
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Der Junge",
+        "start": 0,
+        "end": 9,
+        "lemma": "Junge",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "Der Junge ist das Subjekt. Deshalb steht er im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "ein Schüler",
+        "start": 14,
+        "end": 25,
+        "lemma": "Schüler",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "predicate-nominative",
+        "trigger": "sein",
+        "explanation": "Nach 'sein' steht die Ergänzung im Nominativ, nicht im Akkusativ. 'ein Schüler' beschreibt den Jungen. Deshalb heißt es nicht 'einen Schüler'."
+      }
+    ]
+  },
+  {
+    "id": "a1-005",
+    "level": "A1-A2",
+    "sentence": "Der Mann gibt dem Kind das Buch.",
+    "translation": "The man gives the child the book.",
+    "topics": [
+      "subject",
+      "indirect-object",
+      "direct-object",
+      "mixed-cases"
+    ],
+    "contrastId": null,
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Der Mann",
+        "start": 0,
+        "end": 8,
+        "lemma": "Mann",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "Der Mann ist das Subjekt. Er führt die Handlung aus. Deshalb steht er im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "dem Kind",
+        "start": 14,
+        "end": 22,
+        "lemma": "Kind",
+        "kind": "noun",
+        "gender": "neuter",
+        "number": "singular",
+        "case": "dativ",
+        "reason": "indirect-object",
+        "trigger": "geben",
+        "explanation": "Das Kind ist der Empfänger des Buches. Es bekommt etwas. Deshalb steht es im Dativ. Frage: Wem gibt der Mann das Buch?"
+      },
+      {
+        "id": "p3",
+        "text": "das Buch",
+        "start": 23,
+        "end": 31,
+        "lemma": "Buch",
+        "kind": "noun",
+        "gender": "neuter",
+        "number": "singular",
+        "case": "akkusativ",
+        "reason": "direct-object",
+        "trigger": "geben",
+        "explanation": "Das Buch ist das direkte Objekt. Es wird gegeben. Deshalb steht es im Akkusativ. Frage: Was gibt der Mann?"
+      }
+    ]
+  },
+  {
+    "id": "a1-006",
+    "level": "A1-A2",
+    "sentence": "Ich helfe dem Mann.",
+    "translation": "I help the man.",
+    "topics": [
+      "subject",
+      "dative-verb"
+    ],
+    "contrastId": "a1-008",
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Ich",
+        "start": 0,
+        "end": 3,
+        "lemma": null,
+        "kind": "pronoun",
+        "gender": null,
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "'Ich' ist das Subjekt und steht im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "dem Mann",
+        "start": 10,
+        "end": 18,
+        "lemma": "Mann",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "dativ",
+        "reason": "dative-verb",
+        "trigger": "helfen",
+        "explanation": "Das Verb 'helfen' verlangt immer den Dativ. Man sagt: jemandem helfen. Es gibt hier kein Akkusativobjekt."
+      }
+    ]
+  },
+  {
+    "id": "a1-007",
+    "level": "A1-A2",
+    "sentence": "Ich danke meiner Mutter.",
+    "translation": "I thank my mother.",
+    "topics": [
+      "subject",
+      "dative-verb"
+    ],
+    "contrastId": null,
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Ich",
+        "start": 0,
+        "end": 3,
+        "lemma": null,
+        "kind": "pronoun",
+        "gender": null,
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "'Ich' ist das Subjekt und steht im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "meiner Mutter",
+        "start": 10,
+        "end": 23,
+        "lemma": "Mutter",
+        "kind": "noun",
+        "gender": "feminine",
+        "number": "singular",
+        "case": "dativ",
+        "reason": "dative-verb",
+        "trigger": "danken",
+        "explanation": "Das Verb 'danken' verlangt immer den Dativ. Man sagt: jemandem danken. 'Mutter' ist feminin, deshalb heißt es 'meiner Mutter'."
+      }
+    ]
+  },
+  {
+    "id": "a1-008",
+    "level": "A1-A2",
+    "sentence": "Ich sehe den Mann.",
+    "translation": "I see the man.",
+    "topics": [
+      "subject",
+      "direct-object",
+      "accusative-verb"
+    ],
+    "contrastId": "a1-006",
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Ich",
+        "start": 0,
+        "end": 3,
+        "lemma": null,
+        "kind": "pronoun",
+        "gender": null,
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "'Ich' ist das Subjekt und steht im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "den Mann",
+        "start": 9,
+        "end": 17,
+        "lemma": "Mann",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "akkusativ",
+        "reason": "accusative-verb",
+        "trigger": "sehen",
+        "explanation": "Das Verb 'sehen' verlangt den Akkusativ. Frage: Wen sehe ich? 'Mann' ist maskulin, deshalb 'den Mann'. 'dem Mann' wäre Dativ."
+      }
+    ]
+  },
+  {
+    "id": "a1-009",
+    "level": "A1-A2",
+    "sentence": "Die Lehrerin hilft den Kindern.",
+    "translation": "The teacher helps the children.",
+    "topics": [
+      "subject",
+      "dative-verb"
+    ],
+    "contrastId": null,
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Die Lehrerin",
+        "start": 0,
+        "end": 12,
+        "lemma": "Lehrerin",
+        "kind": "noun",
+        "gender": "feminine",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "Die Lehrerin ist das Subjekt. Sie hilft. Deshalb steht sie im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "den Kindern",
+        "start": 19,
+        "end": 30,
+        "lemma": "Kind",
+        "kind": "noun",
+        "gender": "neuter",
+        "number": "plural",
+        "case": "dativ",
+        "reason": "dative-verb",
+        "trigger": "helfen",
+        "explanation": "'helfen' verlangt den Dativ. 'Kind' ist neutrum und steht hier im Plural. Der Dativ Plural lautet 'den Kindern'."
+      }
+    ]
+  },
+  {
+    "id": "b1-010",
+    "level": "B1-B2",
+    "sentence": "Ich fahre mit dem Bus.",
+    "translation": "I am going by bus.",
+    "topics": [
+      "subject",
+      "dative-preposition"
+    ],
+    "contrastId": null,
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Ich",
+        "start": 0,
+        "end": 3,
+        "lemma": null,
+        "kind": "pronoun",
+        "gender": null,
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "'Ich' ist das Subjekt und steht im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "mit dem Bus",
+        "start": 10,
+        "end": 21,
+        "lemma": "Bus",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "dativ",
+        "reason": "dative-preposition",
+        "trigger": "mit",
+        "explanation": "Die Präposition 'mit' verlangt immer den Dativ. Deshalb heißt es 'mit dem Bus'."
+      }
+    ]
+  },
+  {
+    "id": "b1-011",
+    "level": "B1-B2",
+    "sentence": "Das Geschenk ist von der Frau.",
+    "translation": "The gift is from the woman.",
+    "topics": [
+      "subject",
+      "dative-preposition"
+    ],
+    "contrastId": "b1-022",
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Das Geschenk",
+        "start": 0,
+        "end": 12,
+        "lemma": "Geschenk",
+        "kind": "noun",
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "Das Geschenk ist das Subjekt. Deshalb steht es im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "von der Frau",
+        "start": 17,
+        "end": 29,
+        "lemma": "Frau",
+        "kind": "noun",
+        "gender": "feminine",
+        "number": "singular",
+        "case": "dativ",
+        "reason": "dative-preposition",
+        "trigger": "von",
+        "explanation": "'von' verlangt immer den Dativ. 'Frau' ist feminin, deshalb 'der Frau'. Das ist hier kein Genitiv. Die Präposition entscheidet den Kasus."
+      }
+    ]
+  },
+  {
+    "id": "b1-012",
+    "level": "B1-B2",
+    "sentence": "Wir gehen durch den Park.",
+    "translation": "We walk through the park.",
+    "topics": [
+      "subject",
+      "accusative-preposition"
+    ],
+    "contrastId": null,
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Wir",
+        "start": 0,
+        "end": 3,
+        "lemma": null,
+        "kind": "pronoun",
+        "gender": null,
+        "number": "plural",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "'Wir' ist das Subjekt und steht im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "durch den Park",
+        "start": 10,
+        "end": 24,
+        "lemma": "Park",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "akkusativ",
+        "reason": "accusative-preposition",
+        "trigger": "durch",
+        "explanation": "Die Präposition 'durch' verlangt immer den Akkusativ. 'Park' ist maskulin, deshalb 'durch den Park'."
+      }
+    ]
+  },
+  {
+    "id": "b1-013",
+    "level": "B1-B2",
+    "sentence": "Das Geschenk ist für das Kind.",
+    "translation": "The gift is for the child.",
+    "topics": [
+      "subject",
+      "accusative-preposition"
+    ],
+    "contrastId": null,
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Das Geschenk",
+        "start": 0,
+        "end": 12,
+        "lemma": "Geschenk",
+        "kind": "noun",
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "Das Geschenk ist das Subjekt. Deshalb steht es im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "für das Kind",
+        "start": 17,
+        "end": 29,
+        "lemma": "Kind",
+        "kind": "noun",
+        "gender": "neuter",
+        "number": "singular",
+        "case": "akkusativ",
+        "reason": "accusative-preposition",
+        "trigger": "für",
+        "explanation": "'für' verlangt immer den Akkusativ. 'Kind' ist neutrum. Die Form 'das Kind' bleibt im Akkusativ und sieht aus wie der Nominativ."
+      }
+    ]
+  },
+  {
+    "id": "b1-014",
+    "level": "B1-B2",
+    "sentence": "Ich laufe im Park.",
+    "translation": "I am running in the park.",
+    "topics": [
+      "subject",
+      "wechselpraeposition",
+      "location"
+    ],
+    "contrastId": "b1-015",
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Ich",
+        "start": 0,
+        "end": 3,
+        "lemma": null,
+        "kind": "pronoun",
+        "gender": null,
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "'Ich' ist das Subjekt und steht im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "im Park",
+        "start": 10,
+        "end": 17,
+        "lemma": "Park",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "dativ",
+        "reason": "wechsel-location",
+        "trigger": "in",
+        "explanation": "'im' ist die Kurzform von 'in dem'. Die Frage lautet 'Wo?'. Die Person läuft im Park, der Ort bleibt derselbe. Deshalb Dativ. Bewegung allein bedeutet nicht Akkusativ."
+      }
+    ]
+  },
+  {
+    "id": "b1-015",
+    "level": "B1-B2",
+    "sentence": "Ich laufe in den Park.",
+    "translation": "I am running into the park.",
+    "topics": [
+      "subject",
+      "wechselpraeposition",
+      "destination"
+    ],
+    "contrastId": "b1-014",
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Ich",
+        "start": 0,
+        "end": 3,
+        "lemma": null,
+        "kind": "pronoun",
+        "gender": null,
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "'Ich' ist das Subjekt und steht im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "in den Park",
+        "start": 10,
+        "end": 21,
+        "lemma": "Park",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "akkusativ",
+        "reason": "wechsel-destination",
+        "trigger": "in",
+        "explanation": "Die Frage lautet 'Wohin?'. Der Park ist das Ziel. Deshalb steht die Ortsangabe im Akkusativ. 'Park' ist maskulin: 'in den Park'."
+      }
+    ]
+  },
+  {
+    "id": "b1-016",
+    "level": "B1-B2",
+    "sentence": "Das Buch liegt auf dem Tisch.",
+    "translation": "The book is lying on the table.",
+    "topics": [
+      "subject",
+      "wechselpraeposition",
+      "location"
+    ],
+    "contrastId": "b1-017",
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Das Buch",
+        "start": 0,
+        "end": 8,
+        "lemma": "Buch",
+        "kind": "noun",
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "Das Buch ist das Subjekt. Es liegt. Deshalb steht es im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "auf dem Tisch",
+        "start": 15,
+        "end": 28,
+        "lemma": "Tisch",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "dativ",
+        "reason": "wechsel-location",
+        "trigger": "auf",
+        "explanation": "Die Frage lautet 'Wo?'. Das Buch bleibt auf dem Tisch. Bei 'auf' steht ein Ort im Dativ. 'Tisch' ist maskulin: 'auf dem Tisch'."
+      }
+    ]
+  },
+  {
+    "id": "b1-017",
+    "level": "B1-B2",
+    "sentence": "Ich lege das Buch auf den Tisch.",
+    "translation": "I put the book onto the table.",
+    "topics": [
+      "subject",
+      "direct-object",
+      "wechselpraeposition",
+      "destination",
+      "mixed-cases"
+    ],
+    "contrastId": "b1-016",
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Ich",
+        "start": 0,
+        "end": 3,
+        "lemma": null,
+        "kind": "pronoun",
+        "gender": null,
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "'Ich' ist das Subjekt und steht im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "das Buch",
+        "start": 9,
+        "end": 17,
+        "lemma": "Buch",
+        "kind": "noun",
+        "gender": "neuter",
+        "number": "singular",
+        "case": "akkusativ",
+        "reason": "direct-object",
+        "trigger": "legen",
+        "explanation": "'legen' hat ein direktes Objekt. Das Buch wird an einen anderen Ort gelegt und steht im Akkusativ. Frage: Was lege ich?"
+      },
+      {
+        "id": "p3",
+        "text": "auf den Tisch",
+        "start": 18,
+        "end": 31,
+        "lemma": "Tisch",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "akkusativ",
+        "reason": "wechsel-destination",
+        "trigger": "auf",
+        "explanation": "Die Frage lautet 'Wohin?'. Der Tisch ist das Ziel. Deshalb Akkusativ: 'auf den Tisch'."
+      }
+    ]
+  },
+  {
+    "id": "b1-018",
+    "level": "B1-B2",
+    "sentence": "Die Katze sitzt unter dem Bett.",
+    "translation": "The cat is sitting under the bed.",
+    "topics": [
+      "subject",
+      "wechselpraeposition",
+      "location"
+    ],
+    "contrastId": "b1-019",
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Die Katze",
+        "start": 0,
+        "end": 9,
+        "lemma": "Katze",
+        "kind": "noun",
+        "gender": "feminine",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "Die Katze ist das Subjekt. Sie sitzt. Deshalb steht sie im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "unter dem Bett",
+        "start": 16,
+        "end": 30,
+        "lemma": "Bett",
+        "kind": "noun",
+        "gender": "neuter",
+        "number": "singular",
+        "case": "dativ",
+        "reason": "wechsel-location",
+        "trigger": "unter",
+        "explanation": "Die Frage lautet 'Wo?'. Die Katze bleibt unter dem Bett. Deshalb Dativ. 'Bett' ist neutrum: 'unter dem Bett'."
+      }
+    ]
+  },
+  {
+    "id": "b1-019",
+    "level": "B1-B2",
+    "sentence": "Die Katze läuft unter das Bett.",
+    "translation": "The cat runs under the bed.",
+    "topics": [
+      "subject",
+      "wechselpraeposition",
+      "destination"
+    ],
+    "contrastId": "b1-018",
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Die Katze",
+        "start": 0,
+        "end": 9,
+        "lemma": "Katze",
+        "kind": "noun",
+        "gender": "feminine",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "Die Katze ist das Subjekt. Sie läuft. Deshalb steht sie im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "unter das Bett",
+        "start": 16,
+        "end": 30,
+        "lemma": "Bett",
+        "kind": "noun",
+        "gender": "neuter",
+        "number": "singular",
+        "case": "akkusativ",
+        "reason": "wechsel-destination",
+        "trigger": "unter",
+        "explanation": "Die Frage lautet 'Wohin?'. Das Bett ist das Ziel, der Ort wechselt. Deshalb Akkusativ: 'unter das Bett'. Nicht jede Bewegung steht im Akkusativ."
+      }
+    ]
+  },
+  {
+    "id": "b1-020",
+    "level": "B1-B2",
+    "sentence": "Das Bild hängt an der Wand.",
+    "translation": "The picture is hanging on the wall.",
+    "topics": [
+      "subject",
+      "wechselpraeposition",
+      "location"
+    ],
+    "contrastId": "b1-021",
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Das Bild",
+        "start": 0,
+        "end": 8,
+        "lemma": "Bild",
+        "kind": "noun",
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "Das Bild ist das Subjekt. Es hängt an einem Ort. Deshalb steht es im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "an der Wand",
+        "start": 15,
+        "end": 26,
+        "lemma": "Wand",
+        "kind": "noun",
+        "gender": "feminine",
+        "number": "singular",
+        "case": "dativ",
+        "reason": "wechsel-location",
+        "trigger": "an",
+        "explanation": "Die Frage lautet 'Wo?'. Das Bild bleibt an der Wand. Deshalb Dativ. 'Wand' ist feminin: 'an der Wand'."
+      }
+    ]
+  },
+  {
+    "id": "b1-021",
+    "level": "B1-B2",
+    "sentence": "Ich hänge das Bild an die Wand.",
+    "translation": "I hang the picture on the wall.",
+    "topics": [
+      "subject",
+      "direct-object",
+      "wechselpraeposition",
+      "destination",
+      "mixed-cases"
+    ],
+    "contrastId": "b1-020",
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Ich",
+        "start": 0,
+        "end": 3,
+        "lemma": null,
+        "kind": "pronoun",
+        "gender": null,
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "'Ich' ist das Subjekt und steht im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "das Bild",
+        "start": 10,
+        "end": 18,
+        "lemma": "Bild",
+        "kind": "noun",
+        "gender": "neuter",
+        "number": "singular",
+        "case": "akkusativ",
+        "reason": "direct-object",
+        "trigger": "hängen",
+        "explanation": "'hängen' hat hier ein direktes Objekt. Das Bild wird an einen neuen Ort gebracht und steht im Akkusativ."
+      },
+      {
+        "id": "p3",
+        "text": "an die Wand",
+        "start": 19,
+        "end": 30,
+        "lemma": "Wand",
+        "kind": "noun",
+        "gender": "feminine",
+        "number": "singular",
+        "case": "akkusativ",
+        "reason": "wechsel-destination",
+        "trigger": "an",
+        "explanation": "Die Frage lautet 'Wohin?'. Die Wand ist das Ziel. Deshalb Akkusativ. 'Wand' ist feminin: 'an die Wand'."
+      }
+    ]
+  },
+  {
+    "id": "b1-022",
+    "level": "B1-B2",
+    "sentence": "Die Tasche der Frau ist neu.",
+    "translation": "The woman's bag is new.",
+    "topics": [
+      "subject",
+      "possession"
+    ],
+    "contrastId": "b1-011",
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Die Tasche",
+        "start": 0,
+        "end": 10,
+        "lemma": "Tasche",
+        "kind": "noun",
+        "gender": "feminine",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "Die Tasche ist das Subjekt. Deshalb steht sie im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "der Frau",
+        "start": 11,
+        "end": 19,
+        "lemma": "Frau",
+        "kind": "noun",
+        "gender": "feminine",
+        "number": "singular",
+        "case": "genitiv",
+        "reason": "genitive-possession",
+        "trigger": null,
+        "explanation": "Der Genitiv drückt hier Zugehörigkeit aus. Frage: Wessen Tasche? 'Frau' ist feminin. 'der Frau' sieht aus wie der Dativ, aber hier gibt es keine Dativpräposition."
+      }
+    ]
+  },
+  {
+    "id": "b1-023",
+    "level": "B1-B2",
+    "sentence": "Das ist das Auto des Mannes.",
+    "translation": "That is the man's car.",
+    "topics": [
+      "subject",
+      "predicate-nominative",
+      "possession"
+    ],
+    "contrastId": null,
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Das",
+        "start": 0,
+        "end": 3,
+        "lemma": null,
+        "kind": "pronoun",
+        "gender": null,
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "'Das' ist das Subjekt, ein Pronomen im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "das Auto",
+        "start": 8,
+        "end": 16,
+        "lemma": "Auto",
+        "kind": "noun",
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "predicate-nominative",
+        "trigger": "sein",
+        "explanation": "Nach 'sein' steht 'das Auto' im Nominativ. Es beschreibt das Subjekt und ist kein Akkusativobjekt."
+      },
+      {
+        "id": "p3",
+        "text": "des Mannes",
+        "start": 17,
+        "end": 27,
+        "lemma": "Mann",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "genitiv",
+        "reason": "genitive-possession",
+        "trigger": null,
+        "explanation": "Der Genitiv drückt hier Besitz aus. Frage: Wessen Auto? 'Mann' ist maskulin, Genitiv: 'des Mannes'."
+      }
+    ]
+  },
+  {
+    "id": "c1-024",
+    "level": "C1",
+    "sentence": "Wegen des Regens bleiben wir zu Hause.",
+    "translation": "We are staying at home because of the rain.",
+    "topics": [
+      "subject",
+      "genitive-preposition"
+    ],
+    "contrastId": null,
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Wegen des Regens",
+        "start": 0,
+        "end": 16,
+        "lemma": "Regen",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "genitiv",
+        "reason": "genitive-preposition",
+        "trigger": "wegen",
+        "explanation": "Im Standarddeutschen verlangt 'wegen' den Genitiv. 'des Regens' nennt den Grund. 'Regen' ist maskulin."
+      },
+      {
+        "id": "p2",
+        "text": "wir",
+        "start": 25,
+        "end": 28,
+        "lemma": null,
+        "kind": "pronoun",
+        "gender": null,
+        "number": "plural",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "'wir' ist das Subjekt und steht im Nominativ. Es steht nach dem Verb, weil die Angabe am Anfang steht. Die Position entscheidet den Kasus nicht."
+      }
+    ]
+  },
+  {
+    "id": "c1-025",
+    "level": "C1",
+    "sentence": "Der Lehrer erklärt dem Schüler die Regel des Verbs.",
+    "translation": "The teacher explains the rule of the verb to the pupil.",
+    "topics": [
+      "subject",
+      "indirect-object",
+      "direct-object",
+      "possession",
+      "mixed-cases"
+    ],
+    "contrastId": null,
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Der Lehrer",
+        "start": 0,
+        "end": 10,
+        "lemma": "Lehrer",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "Der Lehrer ist das Subjekt. Er erklärt. Deshalb steht er im Nominativ."
+      },
+      {
+        "id": "p2",
+        "text": "dem Schüler",
+        "start": 19,
+        "end": 30,
+        "lemma": "Schüler",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "dativ",
+        "reason": "indirect-object",
+        "trigger": "erklären",
+        "explanation": "'erklären' nennt die Person im Dativ. Der Schüler bekommt die Erklärung. Frage: Wem?"
+      },
+      {
+        "id": "p3",
+        "text": "die Regel",
+        "start": 31,
+        "end": 40,
+        "lemma": "Regel",
+        "kind": "noun",
+        "gender": "feminine",
+        "number": "singular",
+        "case": "akkusativ",
+        "reason": "direct-object",
+        "trigger": "erklären",
+        "explanation": "Die Regel ist das direkte Objekt. Frage: Was erklärt der Lehrer? 'Regel' ist feminin, Akkusativ: 'die Regel'."
+      },
+      {
+        "id": "p4",
+        "text": "des Verbs",
+        "start": 41,
+        "end": 50,
+        "lemma": "Verb",
+        "kind": "noun",
+        "gender": "neuter",
+        "number": "singular",
+        "case": "genitiv",
+        "reason": "genitive-possession",
+        "trigger": null,
+        "explanation": "Der Genitiv drückt Zugehörigkeit aus: die Regel des Verbs. Frage: Wessen Regel? 'Verb' ist neutrum, Genitiv: 'des Verbs'."
+      }
+    ]
+  },
+  {
+    "id": "c2-026",
+    "level": "C2",
+    "sentence": "Trotz des Sturms hilft der Arzt der Patientin.",
+    "translation": "Despite the storm, the doctor helps the patient.",
+    "topics": [
+      "subject",
+      "dative-verb",
+      "genitive-preposition",
+      "mixed-cases"
+    ],
+    "contrastId": null,
+    "active": true,
+    "parts": [
+      {
+        "id": "p1",
+        "text": "Trotz des Sturms",
+        "start": 0,
+        "end": 16,
+        "lemma": "Sturm",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "genitiv",
+        "reason": "genitive-preposition",
+        "trigger": "trotz",
+        "explanation": "'trotz' verlangt den Genitiv. 'Sturm' ist maskulin: 'trotz des Sturms'."
+      },
+      {
+        "id": "p2",
+        "text": "der Arzt",
+        "start": 23,
+        "end": 31,
+        "lemma": "Arzt",
+        "kind": "noun",
+        "gender": "masculine",
+        "number": "singular",
+        "case": "nominativ",
+        "reason": "subject",
+        "trigger": null,
+        "explanation": "Der Arzt ist das Subjekt. Er hilft. Deshalb Nominativ, auch wenn er nicht am Satzanfang steht."
+      },
+      {
+        "id": "p3",
+        "text": "der Patientin",
+        "start": 32,
+        "end": 45,
+        "lemma": "Patientin",
+        "kind": "noun",
+        "gender": "feminine",
+        "number": "singular",
+        "case": "dativ",
+        "reason": "dative-verb",
+        "trigger": "helfen",
+        "explanation": "'helfen' verlangt immer den Dativ. 'Patientin' ist feminin: 'der Patientin'. Die Form sieht aus wie der Genitiv, aber das Verb entscheidet den Kasus."
+      }
+    ]
+  }
+]
