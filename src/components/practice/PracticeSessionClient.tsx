@@ -371,13 +371,21 @@ export function PracticeSessionClient({
         <ContrastCompare sentence={sentence} />
       ) : null}
 
-      <div className="mt-auto shrink-0 -mx-4 bg-canvas px-4 py-4">
-        {resolved ? (
-          <button type="button" onClick={handleNext} className="btn-pill-white w-full">
-            Weiter
-          </button>
-        ) : null}
-      </div>
+      <div className="mt-auto shrink-0" aria-hidden />
+
+      {resolved ? (
+        <div className="fixed inset-x-0 bottom-0 z-40">
+          <div className="mx-auto max-w-md bg-none px-4 pt-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
+            <button
+              type="button"
+              onClick={handleNext}
+              className="btn-pill-white w-full"
+            >
+              Weiter
+            </button>
+          </div>
+        </div>
+      ) : null}
     </div>
   );
 }
